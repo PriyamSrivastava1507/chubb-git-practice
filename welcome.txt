@@ -1,3 +1,4 @@
-Welcome to GIT chubb
-First day
-Second Day
+Welcome to my Git repository!
+
+This is my first feature branch.
+Learning Git branching and pull requests.
