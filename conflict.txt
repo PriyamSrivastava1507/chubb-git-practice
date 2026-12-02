@@ -1,1 +1,2 @@
-There will be conflict
+There is a conflict
+
